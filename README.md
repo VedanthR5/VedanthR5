@@ -14,17 +14,7 @@ I build systems that turn messy real-world data into usable decisions — across
 
 ---
 
-## active processes
-
-```console
-PID   SYSTEM             DESCRIPTION
-001   CivicDuty          Tracking bills, meetings, votes, and local civic signals
-002   Agent Portal       Personal assistant interface with tool use + MCP-style orchestration
-003   DBMS Engine        MVCC/OCC, B+ trees, buffer pools, and query execution internals
-004   Market Pipeline    Producer-consumer research system for BTC volatility drift
-005   LLM Jailbreaking   OWASP-informed testing on common SaaS/API failure points
-```
-
+![GitHub Stats](https://ghstats.dev/api/card?username=VedanthR5&theme=tokyonight&border_radius=10&show_icons=true&show_ring=true)
 ---
 
 ## current threads
