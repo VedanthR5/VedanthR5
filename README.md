@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Vedanth Ramanathan · CMU CS & AI · AI systems, civic tech, databases, security, quant infra" />
+<img src="assets/hero-v2.svg" width="100%" alt="Vedanth Ramanathan · CMU CS & AI · AI systems, civic tech, databases, security, quant infra" />
 
 <br/>
 
