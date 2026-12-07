@@ -6,7 +6,7 @@
 
 <a href="https://vedanthramanathan.com">website</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://linkedin.com/in/vedanthramanathan">linkedin</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://arxiv.org/abs/2309.05646">arxiv</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://orcid.org/0009-0009-0161-995X">orcid</a>
 
-<br/><br/>
+<br/>
 
 **I build systems that turn messy real-world data into usable decisions**<br/>
 <sub>across civic data · agents · infrastructure · security · markets</sub>
@@ -17,12 +17,12 @@
 
 ## now
 
-| | |
-|:--|:--|
-| **learning** | agentic workflows · DBMS internals · API security · vision systems |
-| **building** | CivicDuty · assistant portal · academic DBMS · market-data pipelines |
-| **reading** | systems papers · security writeups · market microstructure notes |
-| **debugging** | brittle abstractions, hidden bottlenecks, and suspiciously green tests |
+<table>
+<tr><td><b>learning</b></td><td>agentic workflows · DBMS internals · API security · vision systems</td></tr>
+<tr><td><b>building</b></td><td>CivicDuty · assistant portal · academic DBMS · market-data pipelines</td></tr>
+<tr><td><b>reading</b></td><td>systems papers · security writeups · market microstructure notes</td></tr>
+<tr><td><b>debugging</b></td><td>brittle abstractions, hidden bottlenecks, and suspiciously green tests</td></tr>
+</table>
 
 ## selected work
 
