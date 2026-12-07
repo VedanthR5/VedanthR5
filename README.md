@@ -76,7 +76,7 @@ Independent study on applying neural networks to melanoma detection.
 ## stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,pytorch,react,threejs,nodejs,postgres,aws,docker,linux&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, C++, PyTorch, React, Three.js, Node.js, Postgres, AWS, Docker, Linux"/>
+  <img src="https://skillicons.dev/icons?i=py,ts,js, html, bash, cpp,pytorch,anaconda,react,threejs,nodejs,postgres,aws,docker, postgres,linux&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, HTML, Bash, C++, PyTorch, Anaconda, React, Three.js, Node.js, Postgres, AWS, Docker, Postgres, Linux"/>
 </p>
 
 ## activity
