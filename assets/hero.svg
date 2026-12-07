@@ -48,62 +48,62 @@
   </g>
 
 <g class="rise" style="animation-delay:2.0s">
-<path d="M740 130 C788 130 787 150 835 150" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 130 C788 130 787 150 835 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="0.00s" repeatCount="indefinite"/></path>
-<path d="M740 130 C788 130 787 212 835 212" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 130 C788 130 787 212 835 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="0.23s" repeatCount="indefinite"/></path>
-<path d="M740 130 C788 130 787 274 835 274" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 130 C788 130 787 274 835 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="0.46s" repeatCount="indefinite"/></path>
-<path d="M740 185 C788 185 787 150 835 150" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 185 C788 185 787 150 835 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="0.69s" repeatCount="indefinite"/></path>
-<path d="M740 185 C788 185 787 212 835 212" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 185 C788 185 787 212 835 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="0.92s" repeatCount="indefinite"/></path>
-<path d="M740 185 C788 185 787 274 835 274" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 185 C788 185 787 274 835 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="1.15s" repeatCount="indefinite"/></path>
-<path d="M740 240 C788 240 787 150 835 150" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 240 C788 240 787 150 835 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="1.38s" repeatCount="indefinite"/></path>
-<path d="M740 240 C788 240 787 212 835 212" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 240 C788 240 787 212 835 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="1.61s" repeatCount="indefinite"/></path>
-<path d="M740 240 C788 240 787 274 835 274" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 240 C788 240 787 274 835 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="1.84s" repeatCount="indefinite"/></path>
-<path d="M740 295 C788 295 787 150 835 150" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 295 C788 295 787 150 835 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="0.07s" repeatCount="indefinite"/></path>
-<path d="M740 295 C788 295 787 212 835 212" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 295 C788 295 787 212 835 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="0.30s" repeatCount="indefinite"/></path>
-<path d="M740 295 C788 295 787 274 835 274" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M740 295 C788 295 787 274 835 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="0.53s" repeatCount="indefinite"/></path>
-<path d="M835 150 C883 150 882 180 930 180" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 150 C883 150 882 180 930 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="0.76s" repeatCount="indefinite"/></path>
-<path d="M835 150 C883 150 882 245 930 245" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 150 C883 150 882 245 930 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="0.99s" repeatCount="indefinite"/></path>
-<path d="M835 212 C883 212 882 180 930 180" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 212 C883 212 882 180 930 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="1.22s" repeatCount="indefinite"/></path>
-<path d="M835 212 C883 212 882 245 930 245" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 212 C883 212 882 245 930 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="1.45s" repeatCount="indefinite"/></path>
-<path d="M835 274 C883 274 882 180 930 180" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 274 C883 274 882 180 930 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="1.68s" repeatCount="indefinite"/></path>
-<path d="M835 274 C883 274 882 245 930 245" stroke="#3b4261" stroke-width="1" fill="none"/>
-<path d="M835 274 C883 274 882 245 930 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="1.91s" repeatCount="indefinite"/></path>
-<circle cx="740" cy="130" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
-<circle cx="740" cy="130" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="740" cy="185" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
-<circle cx="740" cy="185" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
-<circle cx="740" cy="240" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
-<circle cx="740" cy="240" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
-<circle cx="740" cy="295" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
-<circle cx="740" cy="295" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="835" cy="150" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
-<circle cx="835" cy="150" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
-<circle cx="835" cy="212" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
-<circle cx="835" cy="212" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
-<circle cx="835" cy="274" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
-<circle cx="835" cy="274" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="930" cy="180" r="7" fill="#1a1b27" stroke="#f7768e" stroke-width="2"/>
-<circle cx="930" cy="180" r="2.6" fill="#f7768e"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
-<circle cx="930" cy="245" r="7" fill="#1a1b27" stroke="#f7768e" stroke-width="2"/>
-<circle cx="930" cy="245" r="2.6" fill="#f7768e"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
-<text x="740" y="325" text-anchor="middle" font-size="11" fill="#565f89">data</text>
-<text x="930" y="325" text-anchor="middle" font-size="11" fill="#565f89">decisions</text>
+<path d="M775 130 C823 130 814 150 862 150" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 130 C823 130 814 150 862 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="0.00s" repeatCount="indefinite"/></path>
+<path d="M775 130 C823 130 814 212 862 212" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 130 C823 130 814 212 862 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="0.23s" repeatCount="indefinite"/></path>
+<path d="M775 130 C823 130 814 274 862 274" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 130 C823 130 814 274 862 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="0.46s" repeatCount="indefinite"/></path>
+<path d="M775 185 C823 185 814 150 862 150" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 185 C823 185 814 150 862 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="0.69s" repeatCount="indefinite"/></path>
+<path d="M775 185 C823 185 814 212 862 212" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 185 C823 185 814 212 862 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="0.92s" repeatCount="indefinite"/></path>
+<path d="M775 185 C823 185 814 274 862 274" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 185 C823 185 814 274 862 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="1.15s" repeatCount="indefinite"/></path>
+<path d="M775 240 C823 240 814 150 862 150" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 240 C823 240 814 150 862 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="1.38s" repeatCount="indefinite"/></path>
+<path d="M775 240 C823 240 814 212 862 212" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 240 C823 240 814 212 862 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="1.61s" repeatCount="indefinite"/></path>
+<path d="M775 240 C823 240 814 274 862 274" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 240 C823 240 814 274 862 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="1.84s" repeatCount="indefinite"/></path>
+<path d="M775 295 C823 295 814 150 862 150" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 295 C823 295 814 150 862 150" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="0.07s" repeatCount="indefinite"/></path>
+<path d="M775 295 C823 295 814 212 862 212" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 295 C823 295 814 212 862 212" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="0.30s" repeatCount="indefinite"/></path>
+<path d="M775 295 C823 295 814 274 862 274" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M775 295 C823 295 814 274 862 274" stroke="#bf91f3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="0.53s" repeatCount="indefinite"/></path>
+<path d="M862 150 C910 150 897 180 945 180" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 150 C910 150 897 180 945 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="0.76s" repeatCount="indefinite"/></path>
+<path d="M862 150 C910 150 897 245 945 245" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 150 C910 150 897 245 945 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.65s" begin="0.99s" repeatCount="indefinite"/></path>
+<path d="M862 212 C910 212 897 180 945 180" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 212 C910 212 897 180 945 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="3.00s" begin="1.22s" repeatCount="indefinite"/></path>
+<path d="M862 212 C910 212 897 245 945 245" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 212 C910 212 897 245 945 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.60s" begin="1.45s" repeatCount="indefinite"/></path>
+<path d="M862 274 C910 274 897 180 945 180" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 274 C910 274 897 180 945 180" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="1.95s" begin="1.68s" repeatCount="indefinite"/></path>
+<path d="M862 274 C910 274 897 245 945 245" stroke="#3b4261" stroke-width="1" fill="none"/>
+<path d="M862 274 C910 274 897 245 945 245" stroke="#f7768e" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="6 120" opacity="0.9"><animate attributeName="stroke-dashoffset" values="126;0" dur="2.30s" begin="1.91s" repeatCount="indefinite"/></path>
+<circle cx="775" cy="130" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
+<circle cx="775" cy="130" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="775" cy="185" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
+<circle cx="775" cy="185" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="775" cy="240" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
+<circle cx="775" cy="240" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="775" cy="295" r="7" fill="#1a1b27" stroke="#70a5fd" stroke-width="2"/>
+<circle cx="775" cy="295" r="2.6" fill="#70a5fd"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="862" cy="150" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
+<circle cx="862" cy="150" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="862" cy="212" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
+<circle cx="862" cy="212" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="862" cy="274" r="7" fill="#1a1b27" stroke="#bf91f3" stroke-width="2"/>
+<circle cx="862" cy="274" r="2.6" fill="#bf91f3"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="945" cy="180" r="7" fill="#1a1b27" stroke="#f7768e" stroke-width="2"/>
+<circle cx="945" cy="180" r="2.6" fill="#f7768e"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="945" cy="245" r="7" fill="#1a1b27" stroke="#f7768e" stroke-width="2"/>
+<circle cx="945" cy="245" r="2.6" fill="#f7768e"><animate attributeName="r" values="2.6;4;2.6" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+<text x="775" y="325" text-anchor="middle" font-size="11" fill="#565f89">data</text>
+<text x="945" y="325" text-anchor="middle" font-size="11" fill="#565f89">decisions</text>
 </g>
 <text class="fade" style="animation-delay:0.2s" x="40" y="92" font-size="18" fill="#38bdae" font-weight="700">❯</text>
 
@@ -117,7 +117,7 @@
     <set attributeName="opacity" to="0" begin="1.15s"/>
   </rect>
 <text class="rise" style="animation-delay:1.25s" x="40" y="158" font-size="50" fill="url(#g)" font-weight="800" textLength="540" lengthAdjust="spacingAndGlyphs">Vedanth Ramanathan</text>
-<text class="rise" style="animation-delay:1.7s" x="40" y="196" font-size="17" fill="#a9b1d6" >CMU CS &amp; AI ’28  ·  incoming @ desco  ·  ex-Google  ·  ex-Sandia</text>
+<text class="rise" style="animation-delay:1.7s" x="40" y="196" font-size="16" fill="#a9b1d6" >CMU CS &amp; AI ’28 · incoming @ D. E. Shaw &amp; Co. · ex-Google · ex-Sandia</text>
 <text class="fade" style="animation-delay:2.2s" x="40" y="246" font-size="18" fill="#38bdae" font-weight="700">❯</text>
 
   <clipPath id="c2"><rect x="62" y="228" height="27.0" width="0">
