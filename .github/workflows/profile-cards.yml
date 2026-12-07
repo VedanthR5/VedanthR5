@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide=contribs&show=reviews,prs_merged&${{ env.CARD_STYLE }}
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&card_width=467&hide=contribs&show=reviews,prs_merged&${{ env.CARD_STYLE }}
           path: profile/stats.svg
           token: ${{ env.STATS_TOKEN }}
 
@@ -41,7 +41,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,tex,makefile&card_width=420&${{ env.CARD_STYLE }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,tex,makefile,batchfile,powershell&card_width=467&${{ env.CARD_STYLE }}
           path: profile/top-langs.svg
           token: ${{ env.STATS_TOKEN }}
 
