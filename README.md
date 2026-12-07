@@ -4,9 +4,7 @@
 
 <br/>
 
-<a href="https://vedanthramanathan.com"><img src="https://img.shields.io/badge/website-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=70a5fd" alt="Website"/></a>
-<a href="https://linkedin.com/in/vedanthramanathan"><img src="https://img.shields.io/badge/linkedin-1a1b27?style=for-the-badge&logo=linkedin&logoColor=bf91f3" alt="LinkedIn"/></a>
-<a href="https://orcid.org/0009-0009-0161-995X"><img src="https://img.shields.io/badge/orcid-1a1b27?style=for-the-badge&logo=orcid&logoColor=38bdae" alt="ORCID"/></a>
+<a href="https://vedanthramanathan.com">website</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://linkedin.com/in/vedanthramanathan">linkedin</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://arxiv.org/abs/2309.05646">arxiv</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://orcid.org/0009-0009-0161-995X">orcid</a>
 
 <br/><br/>
 
@@ -17,55 +15,71 @@
 
 <br/>
 
-## ⚡ now
+## now
 
 | | |
 |:--|:--|
-| 🧠 **learning** | agentic workflows · DBMS internals · API security · vision systems |
-| 🛠️ **building** | CivicDuty · assistant portal · academic DBMS · market-data pipelines |
-| 📚 **reading** | systems papers · security writeups · market microstructure notes |
-| 🐛 **debugging** | brittle abstractions, hidden bottlenecks, and suspiciously green tests |
+| **learning** | agentic workflows · DBMS internals · API security · vision systems |
+| **building** | CivicDuty · assistant portal · academic DBMS · market-data pipelines |
+| **reading** | systems papers · security writeups · market microstructure notes |
+| **debugging** | brittle abstractions, hidden bottlenecks, and suspiciously green tests |
 
-## 🚀 featured work
+## selected work
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+**[DDoS detection with CNNs](https://github.com/VedanthR5/A-Novel-Deep-Learning-Solution-to-detect-DDoS-attacks-using-Neural-Networks)** &nbsp;`TensorFlow`<br/>
+Science fair project: a CNN that flags DDoS traffic in real packet captures (CICDDoS2019), 99.6% accuracy. US Army &amp; Navy excellence awards, 3rd at fair. [paper ↗](https://arxiv.org/abs/2309.05646)
+
+</td>
 <td width="50%" valign="top">
 
 **[GUIDE](https://github.com/VedanthR5/GUIDE)** &nbsp;`Python`<br/>
 Error-guided masking for diffusion refinement of autoregressive drafts. Beats SpecRef.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Quantfolio](https://github.com/VedanthR5/Quantfolio-Optimization)** &nbsp;`Python`<br/>
-Portfolio optimization you can play with — [live app ↗](https://vrquantfolio.streamlit.app/)
+Portfolio optimization you can play with. [live app ↗](https://vrquantfolio.streamlit.app/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[Aegis](https://github.com/VedanthR5/un_dbricks_aegis)** &nbsp;`TypeScript`<br/>
 UN Datathon project on Databricks, digging into funding data. Built with Shiva Soundappan &amp; Ashray Pamula.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-**[v2v-Zetamac](https://github.com/VedanthR5/v2v-Zetamac)** &nbsp;`JavaScript`<br/>
-A faster mental-math trainer with per-problem analytics to show where you're slow.
+**[FoodCycle](https://github.com/VedanthR5/FoodCycle)** &nbsp;`React · AWS Amplify`<br/>
+Congressional App Challenge (TX-37) app to cut supermarket food waste.
+
+</td>
+<td width="50%" valign="top">
+
+**[MelanomaCNN](https://github.com/VedanthR5/MelanomaCNN)** &nbsp;`Python`<br/>
+Independent study on applying neural networks to melanoma detection.
 
 </td>
 </tr>
 </table>
 
-## 🧰 stack
+<sub>also: <a href="https://github.com/VedanthR5/v2v-Zetamac">v2v-Zetamac</a> (mental-math trainer) · <a href="https://github.com/VedanthR5/portfolio">portfolio</a> (React + Three.js)</sub>
+
+## stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,pytorch,react,threejs,nodejs,postgres,aws,docker,linux&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, C++, PyTorch, React, Three.js, Node.js, Postgres, AWS, Docker, Linux"/>
 </p>
 
-## 📈 activity
+## activity
 
 <p align="center">
   <img src="profile/stats.svg" width="49%" alt="GitHub stats"/>
